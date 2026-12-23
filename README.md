@@ -1,10 +1,4 @@
 <div align="center">
-  <img src="assets/anuj-github-banner.png" width="100%" alt="Anuj Mandlik GitHub Banner">
-</div>
-
-<!-- ===================== HERO SECTION ===================== -->
-
-<div align="center">
 
 <img src="assets/anuj-github-banner.png" width="100%" alt="Anuj Mandlik - AI/ML Engineer and Software Developer"/>
 
