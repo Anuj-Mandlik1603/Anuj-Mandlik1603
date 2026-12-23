@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="assets/anuj-github-banner.png" width="100%" alt="Anuj Mandlik GitHub Banner">
+</div>
+
 - 👋 Hi, I’m Anuj Mandlik 
 - 👀 I’m interested in built new innovation ...
 - 🌱 I’m currently learning Computer Science Engineering Student ...
